@@ -1,0 +1,9 @@
+{
+  "name": "Rout Watch",
+  "description": "Kumpulan sumber streaming subtitle Indonesia untuk Cloudstream.",
+  "iconUrl": "https://amp.kazefuri.cloud/assets/favicon.webp",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://ifanid.github.io/rout-watch-ext/plugins.json"
+  ]
+}

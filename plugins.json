@@ -64,10 +64,10 @@
   },
   {
     "iconUrl": "https://i3.wp.com/212.86.121.175/wp-content/uploads/2021/05/Oppadrama.png",
-    "fileHash": "sha256-df2a186553c872567b71619de26c7b98eb3b084c4f83408459c0b20b65e7e612",
+    "fileHash": "sha256-f060ef2c3ebeb6d4397d3896b71c31039ec12e17d242f90a4103820644f2932c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
-    "fileSize": 31922,
+    "fileSize": 33640,
     "status": 2,
     "language": "id",
     "authors": [
@@ -77,7 +77,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "Oppadrama",
     "description": "Drama Korea, film, dan variety show subtitle Indonesia dari Oppadrama",
     "url": "https://ifanid.github.io/rout-watch-ext/Oppadrama.cs3",

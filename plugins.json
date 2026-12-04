@@ -1,5 +1,47 @@
 [
   {
+    "iconUrl": "https://anichin.moe/wp-content/uploads/2023/05/cropped-7c6qsksq-1-300x300.png",
+    "fileHash": "sha256-85878d4c0d2a2e1a084388f5dba38897dec9adba3af25346e373da4383acb2b5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
+    "fileSize": 15522,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "IfanID"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "version": 1,
+    "internalName": "Anichin",
+    "description": "Donghua subtitle Indonesia dari Anichin",
+    "url": "https://ifanid.github.io/rout-watch-ext/Anichin.cs3",
+    "name": "Anichin"
+  },
+  {
+    "iconUrl": "https://idlixmovie.com/uploads/branding/mso388wh-4a1d10183f.png",
+    "fileHash": "sha256-6e5c2f51487c07500c4f83c8d8d43bcc7a78c4075d6925e122a90f0337d3a346",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
+    "fileSize": 42171,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "IfanID"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "Idlix",
+    "description": "Film dan series subtitle Indonesia dari Idlix",
+    "url": "https://ifanid.github.io/rout-watch-ext/Idlix.cs3",
+    "name": "Idlix"
+  },
+  {
     "iconUrl": "https://amp.kazefuri.cloud/assets/favicon.webp",
     "fileHash": "sha256-96faabeab6ff4c03ceb04ac2d192bd32165d6176144f2f46627ff21229476c58",
     "apiVersion": 1,
@@ -19,5 +61,26 @@
     "description": "Streaming donghua subtitle Indonesia dari Kazefuri",
     "url": "https://ifanid.github.io/rout-watch-ext/Kazefuri.cs3",
     "name": "Kazefuri"
+  },
+  {
+    "iconUrl": "https://i3.wp.com/212.86.121.175/wp-content/uploads/2021/05/Oppadrama.png",
+    "fileHash": "sha256-f3192b33bd39be8423d3919ad170f57c5586d6de9438fd7006ae00e004f6e203",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
+    "fileSize": 19179,
+    "status": 2,
+    "language": "id",
+    "authors": [
+      "IfanID"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "Oppadrama",
+    "description": "Drama Korea, film, dan variety show subtitle Indonesia dari Oppadrama",
+    "url": "https://ifanid.github.io/rout-watch-ext/Oppadrama.cs3",
+    "name": "Oppadrama"
   }
 ]

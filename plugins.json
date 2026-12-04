@@ -1,10 +1,10 @@
 [
   {
-    "iconUrl": "https://anichin.moe/wp-content/uploads/2023/05/cropped-7c6qsksq-1-300x300.png",
-    "fileHash": "sha256-85878d4c0d2a2e1a084388f5dba38897dec9adba3af25346e373da4383acb2b5",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anichin.moe&sz=256",
+    "fileHash": "sha256-baf46d9f948cacb3c1d7ef7717b95ec23d3984a2c14619ed59ca4b01aff5ceec",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
-    "fileSize": 15522,
+    "fileSize": 17280,
     "status": 1,
     "language": "id",
     "authors": [
@@ -14,7 +14,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 1,
+    "version": 2,
     "internalName": "Anichin",
     "description": "Donghua subtitle Indonesia dari Anichin",
     "url": "https://ifanid.github.io/rout-watch-ext/Anichin.cs3",
@@ -22,10 +22,10 @@
   },
   {
     "iconUrl": "https://idlixmovie.com/uploads/branding/mso388wh-4a1d10183f.png",
-    "fileHash": "sha256-6e5c2f51487c07500c4f83c8d8d43bcc7a78c4075d6925e122a90f0337d3a346",
+    "fileHash": "sha256-27035205ff548b3eea490b3224338709d0f6eb81a30f7389b52c5edc4fcce582",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
-    "fileSize": 42171,
+    "fileSize": 44376,
     "status": 1,
     "language": "id",
     "authors": [
@@ -35,7 +35,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Idlix",
     "description": "Film dan series subtitle Indonesia dari Idlix",
     "url": "https://ifanid.github.io/rout-watch-ext/Idlix.cs3",
@@ -64,10 +64,10 @@
   },
   {
     "iconUrl": "https://i3.wp.com/212.86.121.175/wp-content/uploads/2021/05/Oppadrama.png",
-    "fileHash": "sha256-f3192b33bd39be8423d3919ad170f57c5586d6de9438fd7006ae00e004f6e203",
+    "fileHash": "sha256-e904cbe2bba6d54cf97a329f5d3c23470bc3c151f1802b1f712a59a493d1d6bb",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
-    "fileSize": 19179,
+    "fileSize": 24240,
     "status": 2,
     "language": "id",
     "authors": [
@@ -77,7 +77,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 1,
+    "version": 4,
     "internalName": "Oppadrama",
     "description": "Drama Korea, film, dan variety show subtitle Indonesia dari Oppadrama",
     "url": "https://ifanid.github.io/rout-watch-ext/Oppadrama.cs3",

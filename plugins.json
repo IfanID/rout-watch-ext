@@ -1,10 +1,10 @@
 [
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://anichin.moe&sz=256",
-    "fileHash": "sha256-baf46d9f948cacb3c1d7ef7717b95ec23d3984a2c14619ed59ca4b01aff5ceec",
+    "fileHash": "sha256-967b3563623b6b30b12e655c60daab455cfeaf85d6a610abb17e7bbf56194e28",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
-    "fileSize": 17280,
+    "fileSize": 30064,
     "status": 1,
     "language": "id",
     "authors": [
@@ -14,7 +14,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "Anichin",
     "description": "Donghua subtitle Indonesia dari Anichin",
     "url": "https://ifanid.github.io/rout-watch-ext/Anichin.cs3",

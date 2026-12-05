@@ -22,10 +22,10 @@
   },
   {
     "iconUrl": "https://idlixmovie.com/uploads/branding/mso388wh-4a1d10183f.png",
-    "fileHash": "sha256-27035205ff548b3eea490b3224338709d0f6eb81a30f7389b52c5edc4fcce582",
+    "fileHash": "sha256-bf164856f06b7d0bc2ee68b52afacb1649dfa8e5e06d9ee3438d10f796fefe6a",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
-    "fileSize": 44376,
+    "fileSize": 44589,
     "status": 1,
     "language": "id",
     "authors": [
@@ -35,7 +35,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 3,
+    "version": 4,
     "internalName": "Idlix",
     "description": "Film dan series subtitle Indonesia dari Idlix",
     "url": "https://ifanid.github.io/rout-watch-ext/Idlix.cs3",

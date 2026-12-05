@@ -43,10 +43,10 @@
   },
   {
     "iconUrl": "https://amp.kazefuri.cloud/assets/favicon.webp",
-    "fileHash": "sha256-96faabeab6ff4c03ceb04ac2d192bd32165d6176144f2f46627ff21229476c58",
+    "fileHash": "sha256-52737bd2525f03d92e91fe8a5be231b05f9cb5551a86c1c9a60c0bffd5a40cee",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/IfanID/rout-watch-ext",
-    "fileSize": 21534,
+    "fileSize": 28365,
     "status": 1,
     "language": "id",
     "authors": [
@@ -56,7 +56,7 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "Kazefuri",
     "description": "Streaming donghua subtitle Indonesia dari Kazefuri",
     "url": "https://ifanid.github.io/rout-watch-ext/Kazefuri.cs3",
